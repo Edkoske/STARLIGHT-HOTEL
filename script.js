@@ -23,8 +23,8 @@ const menuItems = [
   { name: "Fresh Cup", price: 50, category: "Drinks" }
 ];
 
-// Add the hotel's international phone number here, digits only, including country code.
-const WHATSAPP_PHONE = "";
+// Use the hotel's Kenyan local number or an international number, digits only.
+const WHATSAPP_PHONE = "0710241295";
 
 const menuGrid = document.querySelector("#menu-grid");
 const searchInput = document.querySelector("#menu-search");
@@ -153,20 +153,21 @@ document.querySelectorAll("[data-copy]").forEach((button) => {
   });
 });
 
+const whatsappDigits = WHATSAPP_PHONE.replace(/\D/g, "");
+const whatsappNumber = whatsappDigits.startsWith("0")
+  ? `254${whatsappDigits.slice(1)}`
+  : whatsappDigits;
+
 document.querySelectorAll("[data-whatsapp-link]").forEach((link) => {
+  if (/^\d{10,15}$/.test(whatsappNumber)) {
+    link.href = `https://wa.me/${whatsappNumber}`;
+    link.target = "_blank";
+    link.rel = "noopener noreferrer";
+    return;
+  }
   link.addEventListener("click", (event) => {
-    if (!WHATSAPP_PHONE) {
-      event.preventDefault();
-      showToast("WhatsApp contact will be available once a phone number is added.");
-      return;
-    }
     event.preventDefault();
-    const phone = WHATSAPP_PHONE.replace(/\D/g, "");
-    if (!phone) {
-      showToast("Please add a valid WhatsApp phone number in script.js.");
-      return;
-    }
-    window.open(`https://wa.me/${phone}`, "_blank", "noopener,noreferrer");
+    showToast("Please add a valid WhatsApp phone number in script.js.");
   });
 });
 
