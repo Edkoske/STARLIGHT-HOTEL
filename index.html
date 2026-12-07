@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101d2d">
+  <meta name="description" content="Welcome to Starlight Hotel — good food, great service and always-welcoming hospitality. Explore our Kenyan menu and payment options.">
+  <title>Starlight Hotel | Good Food, Great Service</title>
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <div class="header-inner">
+      <a class="brand" href="#top" aria-label="Starlight Hotel home">
+        <img src="assets/logo.svg" alt="" width="44" height="44">
+        <span class="brand-copy"><strong>STARLIGHT</strong><small>HOTEL</small></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="primary-nav" id="primary-navigation" aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#menu">Our Menu</a>
+        <a href="#about">Our Story</a>
+        <a href="#payments">Payments</a>
+        <a href="#contact">Contact</a>
+        <a class="nav-cta" href="#menu">Explore menu <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero-image" role="img" aria-label="A warmly presented meal with fresh ingredients"></div>
+      <div class="hero-shade"></div>
+      <div class="hero-content page-width">
+        <p class="eyebrow"><span></span> A warm welcome, every time</p>
+        <h1 id="hero-title">A little taste<br>of <em>home.</em></h1>
+        <p class="hero-description">Good food, great service, and a place at the table for everyone.</p>
+        <div class="hero-actions">
+          <a class="button button-gold" href="#menu">Explore menu <span aria-hidden="true">↗</span></a>
+          <a class="button button-outline" href="#payments">Payment options</a>
+        </div>
+        <div class="hero-note"><span class="note-rule"></span><span>STARLIGHT HOTEL<br><small>Good Food • Great Service • Always Welcoming</small></span></div>
+      </div>
+      <a class="hero-scroll" href="#welcome"><span></span> Scroll to discover</a>
+      <div class="hero-index" aria-hidden="true">01 <span>/</span> 04</div>
+    </section>
+
+    <section class="welcome section-pad" id="welcome">
+      <div class="welcome-mark" aria-hidden="true">S</div>
+      <div class="welcome-copy reveal">
+        <p class="eyebrow eyebrow-dark">Karibu to Starlight</p>
+        <h2>Good food.<br><em>Good company.</em></h2>
+        <p>There’s something special about a meal that feels like it was made just for you. At Starlight Hotel, we bring together familiar Kenyan favourites, thoughtful service and the easy warmth of a place that feels like home.</p>
+        <a class="text-link" href="#about">Get to know us <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="welcome-stamp" aria-label="Always welcoming"><span>ALWAYS</span><strong>WELCOME</strong><span>AT STARLIGHT</span></div>
+    </section>
+
+    <section class="menu-section section-pad" id="menu" aria-labelledby="menu-title">
+      <div class="section-heading reveal">
+        <p class="eyebrow"><span></span> Made with care, served with a smile</p>
+        <h2 id="menu-title">Something for <em>everyone.</em></h2>
+        <p>From a quick cup of chai to a proper plate of nyama, find your favourite.</p>
+      </div>
+      <div class="menu-tools">
+        <label class="search-wrap">
+          <span class="sr-only">Search menu</span>
+          <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>
+          <input id="menu-search" type="search" placeholder="Search the menu..." autocomplete="off">
+        </label>
+        <div class="filter-list" role="group" aria-label="Filter menu by category" id="menu-filters">
+          <button class="filter-button is-active" type="button" data-category="All" aria-pressed="true">All</button>
+          <button class="filter-button" type="button" data-category="Tea & Snacks" aria-pressed="false">Tea &amp; Snacks</button>
+          <button class="filter-button" type="button" data-category="Accompaniments" aria-pressed="false">Accompaniments</button>
+          <button class="filter-button" type="button" data-category="Ugali Meals" aria-pressed="false">Ugali Meals</button>
+          <button class="filter-button" type="button" data-category="Meat & Other Meals" aria-pressed="false">Meat &amp; Other Meals</button>
+          <button class="filter-button" type="button" data-category="Drinks" aria-pressed="false">Drinks</button>
+        </div>
+      </div>
+      <p class="menu-count" id="menu-count" aria-live="polite"></p>
+      <div class="menu-grid" id="menu-grid" aria-live="polite"></div>
+      <p class="no-results" id="no-results" hidden>No dishes match that search. Try another name or category.</p>
+      <div class="menu-poster-wrap reveal">
+        <div class="poster-copy">
+          <p class="eyebrow eyebrow-dark">A little something to take away</p>
+          <h3>Our menu,<br><em>at a glance.</em></h3>
+          <p>Save a look at our menu highlights, then come by for the full experience.</p>
+          <a class="text-link" href="assets/menu-poster.svg" target="_blank" rel="noopener">View menu poster <span aria-hidden="true">↗</span></a>
+        </div>
+        <a class="poster-preview" href="assets/menu-poster.svg" target="_blank" rel="noopener" aria-label="Open Starlight Hotel menu poster">
+          <img src="assets/menu-poster.svg" alt="Starlight Hotel menu poster with Kenyan meals and prices">
+          <span class="poster-open">View poster <span aria-hidden="true">↗</span></span>
+        </a>
+      </div>
+    </section>
+
+    <section class="about-section section-pad" id="about">
+      <div class="about-photo reveal">
+        <div class="about-photo-frame"></div>
+        <div class="photo-caption"><span>THE STARLIGHT WAY</span><span>HOSPITALITY, FROM THE HEART</span></div>
+      </div>
+      <div class="about-copy reveal">
+        <p class="eyebrow"><span></span> A place to feel at home</p>
+        <h2>Rooted in good food.<br><em>Remembered for the welcome.</em></h2>
+        <p>Starlight Hotel is built around the simple things that matter: satisfying food, friendly faces and service that makes you feel looked after.</p>
+        <p>We’re proud to share the Kenyan dishes people know and love, served with care and a generous helping of hospitality. Whether you’re stopping in for a snack or settling down for a meal, you’re always welcome here.</p>
+        <div class="about-signoff"><span class="signoff-rule"></span><span>Good Food • Great Service • Always Welcoming</span></div>
+      </div>
+    </section>
+
+    <section class="payment-section section-pad" id="payments" aria-labelledby="payment-title">
+      <div class="payment-heading reveal">
+        <div>
+          <p class="eyebrow"><span></span> Easy ways to pay</p>
+          <h2 id="payment-title">Settle in.<br><em>Pay your way.</em></h2>
+        </div>
+        <p>Choose your preferred option. Tap a detail to copy it when you’re ready.</p>
+      </div>
+      <div class="payment-grid">
+        <article class="payment-card payment-featured reveal">
+          <div class="payment-icon" aria-hidden="true">M</div>
+          <div class="payment-method">M-PESA</div>
+          <h3>Paybill</h3>
+          <div class="payment-detail"><span>Paybill number</span><button class="copy-button" type="button" data-copy="247247" aria-label="Copy M-PESA Paybill number 247247"><strong>247247</strong><span>Copy</span></button></div>
+          <div class="payment-detail"><span>Account number</span><button class="copy-button" type="button" data-copy="0742-596-264" aria-label="Copy account number 0742-596-264"><strong>0742-596-264</strong><span>Copy</span></button></div>
+          <div class="payment-detail"><span>Account name</span><strong class="account-name">STARLIGHT HOTEL</strong></div>
+        </article>
+        <article class="payment-card reveal">
+          <div class="payment-icon equity-icon" aria-hidden="true">E</div>
+          <div class="payment-method">EQUITY</div>
+          <h3>Till / Account</h3>
+          <div class="payment-detail"><span>Till / account number</span><button class="copy-button" type="button" data-copy="0742-596-264" aria-label="Copy Equity Till or account number 0742-596-264"><strong>0742-596-264</strong><span>Copy</span></button></div>
+          <div class="payment-detail"><span>Account name</span><strong class="account-name">STARLIGHT HOTEL</strong></div>
+        </article>
+        <article class="payment-card other-payments reveal">
+          <div class="payment-icon phone-icon" aria-hidden="true">↗</div>
+          <div class="payment-method">MORE OPTIONS</div>
+          <h3>Mobile money</h3>
+          <div class="other-method"><span class="method-dot"></span><span>Airtel Money</span><span class="method-note">Available</span></div>
+          <div class="other-method"><span class="method-dot"></span><span>Equitel</span><span class="method-note">Available</span></div>
+          <p class="payment-footnote">For assistance with a payment, please speak with a member of our team.</p>
+        </article>
+      </div>
+      <p class="payment-toast" id="copy-status" role="status" aria-live="polite"></p>
+    </section>
+
+    <section class="contact-section section-pad" id="contact">
+      <div class="contact-copy reveal">
+        <p class="eyebrow"><span></span> We’d love to hear from you</p>
+        <h2>Come as you are.<br><em>We’ll put the chai on.</em></h2>
+        <p>Have a question or planning a visit? Get in touch or drop by. We’ll be happy to welcome you.</p>
+        <div class="contact-list">
+          <div class="contact-row"><span class="contact-symbol" aria-hidden="true">↗</span><span><small>CALL US</small><strong>Contact details coming soon</strong></span></div>
+          <div class="contact-row"><span class="contact-symbol" aria-hidden="true">⌖</span><span><small>FIND US</small><strong>Location details coming soon</strong></span></div>
+          <div class="contact-row"><span class="contact-symbol" aria-hidden="true">@</span><span><small>WRITE TO US</small><strong>Email details coming soon</strong></span></div>
+        </div>
+        <a class="button button-gold whatsapp-button" href="#contact" data-whatsapp-link>
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20.5 11.6a8.4 8.4 0 0 1-12.4 7.3L3 20l1.2-4.9a8.4 8.4 0 1 1 16.3-3.5Z"></path><path d="M8.2 7.7c.2-.4.4-.4.7-.4h.4c.1 0 .3 0 .4.3l.7 1.7c.1.2.1.3 0 .5l-.5.6c-.2.2-.2.3-.1.5.2.4.7 1.2 1.5 1.9.9.8 1.6 1.1 2 1.2.2.1.4 0 .5-.1l.7-.8c.2-.2.3-.2.5-.1l1.6.8c.2.1.4.2.4.3s0 .6-.3 1c-.3.4-.8.8-1.5.8-.5 0-1.2-.2-2-.5a9.7 9.7 0 0 1-3.2-2.1 8.2 8.2 0 0 1-2-2.8c-.5-1.1-.1-2.1.2-2.8Z"></path></svg>
+          Message us on WhatsApp <span aria-hidden="true">↗</span>
+        </a>
+      </div>
+      <div class="map-placeholder reveal" role="img" aria-label="Map location placeholder">
+        <div class="map-grid" aria-hidden="true"></div>
+        <div class="map-pin" aria-hidden="true"><span>✦</span></div>
+        <div class="map-label"><span class="map-label-mark">S</span><span><strong>STARLIGHT HOTEL</strong><small>Location map coming soon</small></span></div>
+        <p>Our map will appear here once our location is added.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-main">
+      <a class="brand footer-brand" href="#top" aria-label="Starlight Hotel, back to top">
+        <img src="assets/logo.svg" alt="" width="44" height="44">
+        <span class="brand-copy"><strong>STARLIGHT</strong><small>HOTEL</small></span>
+      </a>
+      <p>Good Food <span>•</span> Great Service <span>•</span> Always Welcoming</p>
+      <a class="footer-top" href="#top">Back to top <span aria-hidden="true">↑</span></a>
+    </div>
+    <div class="footer-bottom"><span>© <span id="current-year"></span> Starlight Hotel. All rights reserved.</span><span>Made for good moments.</span></div>
+  </footer>
+
+  <button class="back-to-top" type="button" aria-label="Back to top">↑</button>
+  <div class="toast" id="site-toast" role="status" aria-live="polite"></div>
+</body>
+</html>
