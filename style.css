@@ -346,8 +346,10 @@ img { display: block; max-width: 100%; }
 .payment-featured { background:#fff7df; }
 .payment-card:nth-child(2) { background:#edf3e9; }
 .payment-card:nth-child(3) { background:#f4ede7; }
-.payment-icon { width:42px; height:42px; display:grid; place-items:center; margin-bottom:16px; border:1px solid var(--ink); border-radius:50%; background:var(--sun); font-family:var(--serif); font-size:16px; }
-.equity-icon { background:var(--mint); }
+.payment-icon { width:48px; height:48px; display:grid; place-items:center; margin-bottom:16px; border:1px solid rgba(23,27,24,.18); border-radius:50%; background:var(--paper); box-shadow:0 4px 12px rgba(23,27,24,.08); overflow:hidden; }
+.payment-icon img { width:100%; height:100%; object-fit:contain; }
+.payment-icon.mpesa-icon,
+.payment-icon.equity-icon { width:96px; border-radius:8px; }
 .phone-icon { background:var(--coral); }
 .payment-method { color:#9d5a49; font-size:8px; font-weight:800; letter-spacing:.18em; }
 .payment-card h3 { margin:3px 0 16px; font-family:var(--serif); font-size:24px; }
