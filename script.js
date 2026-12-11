@@ -24,7 +24,7 @@ const menuItems = [
 ];
 
 // Use the hotel's Kenyan local number or an international number, digits only.
-const WHATSAPP_PHONE = "0710241295";
+const WHATSAPP_PHONE = "0710753830";
 
 const menuGrid = document.querySelector("#menu-grid");
 const searchInput = document.querySelector("#menu-search");

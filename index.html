@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#101d2d">
-  <meta name="description" content="Welcome to Starlight Hotel — good food, great service and always-welcoming hospitality. Explore our Kenyan menu and payment options.">
+  <meta name="description" content="Starlight Hotel serves satisfying Kenyan favourites with warm hospitality. Explore our menu, payment options and WhatsApp contact details.">
   <title>Starlight Hotel | Good Food, Great Service</title>
   <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -29,9 +29,10 @@
         <a href="#home">Home</a>
         <a href="#menu">Our Menu</a>
         <a href="#about">Our Story</a>
+        <a href="#gallery">Gallery</a>
         <a href="#payments">Payments</a>
         <a href="#contact">Contact</a>
-        <a class="nav-cta" href="#menu">Explore menu <span aria-hidden="true">↗</span></a>
+        <a class="nav-cta" href="#contact" data-whatsapp-link>WhatsApp us <span aria-hidden="true">↗</span></a>
       </nav>
     </div>
   </header>
@@ -39,10 +40,10 @@
   <main id="main">
     <section class="hero" id="home" aria-labelledby="hero-title">
       <div class="hero-slider" data-slider="hero" aria-label="Featured food gallery">
-        <div class="hero-slide is-active" role="img" aria-label="A colourful fresh meal" style="background-image:url('https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&amp;fit=crop&amp;w=2200&amp;q=85')"></div>
-        <div class="hero-slide" role="img" aria-label="A table filled with shared dishes" style="background-image:url('https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&amp;fit=crop&amp;w=2200&amp;q=85')"></div>
-        <div class="hero-slide" role="img" aria-label="Fresh pasta and vegetables" style="background-image:url('https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&amp;fit=crop&amp;w=2200&amp;q=85')"></div>
-        <div class="hero-slide" role="img" aria-label="Grilled food ready to serve" style="background-image:url('https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&amp;fit=crop&amp;w=2200&amp;q=85')"></div>
+        <div class="hero-slide is-active" role="img" aria-label="A fresh colourful plate" style="background-image:url('assets/hero-meal.jpg')"></div>
+        <div class="hero-slide" role="img" aria-label="A generous table of grilled dishes" style="background-image:url('assets/shared-table.jpg')"></div>
+        <div class="hero-slide" role="img" aria-label="Fresh pasta and vegetables" style="background-image:url('assets/fresh-pasta.jpg')"></div>
+        <div class="hero-slide" role="img" aria-label="A flame-grilled meal with sides" style="background-image:url('assets/grilled-meal.jpg')"></div>
       </div>
       <div class="hero-shade"></div>
       <div class="hero-slider-controls" aria-label="Hero image controls">
@@ -116,12 +117,48 @@
       </div>
     </section>
 
+    <section class="gallery-section section-pad" id="gallery" aria-labelledby="gallery-title">
+      <div class="gallery-heading reveal">
+        <div>
+          <p class="eyebrow"><span></span> From our kitchen</p>
+          <h2 id="gallery-title">Fresh food.<br><em>Warm moments.</em></h2>
+        </div>
+        <p>A closer look at the colourful plates and relaxed sharing that inspire the Starlight experience.</p>
+      </div>
+      <div class="food-gallery">
+        <figure class="food-card food-card-wide reveal">
+          <img src="assets/hero-meal.jpg" alt="Colourful plate with vegetables, grains and tomatoes" width="1600" height="1067" loading="lazy" decoding="async">
+          <figcaption><span>01</span><strong>Freshly plated</strong></figcaption>
+        </figure>
+        <figure class="food-card reveal">
+          <img src="assets/shared-table.jpg" alt="Shared table set with grilled meats and savoury sides" width="1600" height="1067" loading="lazy" decoding="async">
+          <figcaption><span>02</span><strong>Made for sharing</strong></figcaption>
+        </figure>
+        <figure class="food-card reveal">
+          <img src="assets/grilled-meal.jpg" alt="Flame-grilled meat with tomatoes and crisp sides" width="1600" height="1067" loading="lazy" decoding="async">
+          <figcaption><span>03</span><strong>Flame-grilled favourites</strong></figcaption>
+        </figure>
+        <figure class="food-card reveal">
+          <img src="assets/colourful-dish.jpg" alt="Colourful raspberry cake slice with fresh berries" width="1600" height="1067" loading="lazy" decoding="async">
+          <figcaption><span>04</span><strong>A sweet finish</strong></figcaption>
+        </figure>
+        <figure class="food-card reveal">
+          <img src="assets/barbecue.jpg" alt="Barbecue ribs plated with sides and dipping sauce" width="1600" height="1067" loading="lazy" decoding="async">
+          <figcaption><span>05</span><strong>Hearty plates</strong></figcaption>
+        </figure>
+        <figure class="food-card reveal">
+          <img src="assets/fresh-pasta.jpg" alt="Fresh pasta served with vegetables" width="1600" height="1067" loading="lazy" decoding="async">
+          <figcaption><span>06</span><strong>Fresh and satisfying</strong></figcaption>
+        </figure>
+      </div>
+    </section>
+
     <section class="about-section section-pad" id="about">
       <div class="about-photo reveal">
         <div class="about-slider" data-slider="about" aria-label="Starlight dining gallery">
-          <div class="about-slide is-active" role="img" aria-label="Freshly prepared dishes" style="background-image:url('https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&amp;fit=crop&amp;w=1000&amp;q=85')"></div>
-          <div class="about-slide" role="img" aria-label="Food served at a welcoming table" style="background-image:url('https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&amp;fit=crop&amp;w=1000&amp;q=85')"></div>
-          <div class="about-slide" role="img" aria-label="Colourful cooked meal" style="background-image:url('https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&amp;fit=crop&amp;w=1000&amp;q=85')"></div>
+          <div class="about-slide is-active" role="img" aria-label="Freshly prepared colourful meal" style="background-image:url('assets/hero-meal.jpg')"></div>
+          <div class="about-slide" role="img" aria-label="Food served at a welcoming table" style="background-image:url('assets/shared-table.jpg')"></div>
+          <div class="about-slide" role="img" aria-label="Colourful hearty plate" style="background-image:url('assets/barbecue.jpg')"></div>
         </div>
         <div class="about-photo-frame"></div>
         <div class="about-slider-controls" aria-label="Story image controls">
@@ -185,20 +222,34 @@
         <h2>Come as you are.<br><em>We’ll put the chai on.</em></h2>
         <p>Have a question or planning a visit? Get in touch or drop by. We’ll be happy to welcome you.</p>
         <div class="contact-list">
-          <div class="contact-row"><span class="contact-symbol" aria-hidden="true">↗</span><span><small>CALL US</small><strong>WhatsApp 0710 241 295</strong></span></div>
+          <div class="contact-row"><span class="contact-symbol" aria-hidden="true">↗</span><span><small>CALL US</small><strong>WhatsApp 0710 753830</strong></span></div>
           <div class="contact-row"><span class="contact-symbol" aria-hidden="true">⌖</span><span><small>FIND US</small><strong>Location details available on request</strong></span></div>
           <div class="contact-row"><span class="contact-symbol" aria-hidden="true">@</span><span><small>ENQUIRIES</small><strong>Send us a WhatsApp message</strong></span></div>
         </div>
-        <a class="button button-gold whatsapp-button" href="#contact" data-whatsapp-link aria-label="Message Starlight Hotel on WhatsApp at 0710 241 295">
+        <a class="button button-gold whatsapp-button" href="#contact" data-whatsapp-link aria-label="Message Starlight Hotel on WhatsApp at 0710 753830">
           <svg aria-hidden="true" viewBox="0 0 32 32"><path d="M16.04 3C8.87 3 3.04 8.82 3.04 16c0 2.29.6 4.44 1.65 6.31L3 29l6.85-1.78A12.91 12.91 0 0 0 16.04 29C23.2 29 29 23.18 29 16S23.2 3 16.04 3Zm7.31 18.38c-.31.87-1.82 1.67-2.51 1.77-.65.1-1.48.14-2.39-.15-.55-.17-1.26-.41-2.17-.8-3.82-1.65-6.31-5.48-6.5-5.73-.19-.25-1.55-2.06-1.55-3.93s.98-2.79 1.33-3.17c.35-.38.76-.48 1.02-.48h.73c.23.01.55-.09.86.66.31.76 1.07 2.63 1.16 2.82.1.19.16.42.03.67-.13.25-.19.41-.38.63-.19.22-.4.49-.57.66-.19.19-.38.39-.16.77.22.38.98 1.62 2.11 2.63 1.45 1.29 2.67 1.69 3.05 1.88.38.19.6.16.82-.1.22-.25.95-1.11 1.2-1.49.25-.38.51-.32.86-.19.35.13 2.2 1.04 2.58 1.23.38.19.63.28.72.44.09.16.09.92-.22 1.79Z"/></svg>
-          WhatsApp us · 0710 241 295 <span aria-hidden="true">↗</span>
+          WhatsApp us · 0710 753830 <span aria-hidden="true">↗</span>
         </a>
       </div>
-      <div class="map-placeholder reveal" role="img" aria-label="Map location placeholder">
-        <div class="map-grid" aria-hidden="true"></div>
-        <div class="map-pin" aria-hidden="true"><span>✦</span></div>
-        <div class="map-label"><span class="map-label-mark">S</span><span><strong>STARLIGHT HOTEL</strong><small>Location available on request</small></span></div>
-        <p>Message us on WhatsApp for directions.</p>
+      <div class="contact-panel reveal" aria-label="Starlight Hotel contact information">
+        <div class="contact-panel-top">
+          <span class="contact-panel-mark">S</span>
+          <span><small>PLAN YOUR VISIT</small><strong>Let us know you’re coming</strong></span>
+        </div>
+        <div class="contact-panel-body">
+          <p>Questions about the menu, group orders or directions? Send us a message and our team will be happy to help.</p>
+          <div class="contact-panel-detail">
+            <span>WhatsApp</span>
+            <strong>0710 753830</strong>
+          </div>
+          <div class="contact-panel-detail">
+            <span>Location</span>
+            <strong>Available on request</strong>
+          </div>
+          <a class="button button-gold" href="#contact" data-whatsapp-link>
+            Start a conversation <span aria-hidden="true">↗</span>
+          </a>
+        </div>
       </div>
     </section>
   </main>
